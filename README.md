@@ -84,6 +84,20 @@ A one-click autorun utility for the **Universal Enchants** mod. When playing a n
 
 ---
 
+## 4. BiggerStacks + Sophisticated Patcher (`tools/biggerstacks-sophisticated-patcher`)
+
+### What is it?
+A one-click autorun patcher for **Forge 1.20.1** modpacks using both **Bigger Stacks** and **Sophisticated Core / Storage / Backpacks**. Drop it into `mods/` (or the modpack root) and double-click to patch `transformers/sophisticated_core.xml` inside `biggerstacks*.jar` automatically (adds `m_280092_`, `CookingLogic.canSmelt`, and `StackUpgradeItem.getInventorySlotLimit(IStorageWrapper, double)`).
+
+### Requirements
+- **Minecraft:** `1.20.1` (`Forge`) with `biggerstacks*.jar` and `sophisticatedcore`
+- **Runtime:** Windows 10/11 (uses built-in PowerShell; no Python required)
+
+- **Quick Download:** [fix_biggerstacks_sophisticated.bat (Windows)](https://github.com/Mightycgm/XerocMCMods/releases/download/biggerstacks-sophisticated-patcher-v1.0.0/fix_biggerstacks_sophisticated.bat)
+- 📁 Guide: [`tools/biggerstacks-sophisticated-patcher/`](./tools/biggerstacks-sophisticated-patcher) · 📦 Release: [v1.0.0](https://github.com/Mightycgm/XerocMCMods/releases/tag/biggerstacks-sophisticated-patcher-v1.0.0)
+
+---
+
 ## Building from Source
 
 Each mod target has its own standalone Gradle project under `<mod>/<mc_version>/<loader>/`:
